@@ -11,6 +11,7 @@ When a trigger below fires, read that guide in full before acting (for the workf
 - [Charter](docs/project-charter.md): starting any assignment (read it in full; it is short), and any question of scope, hypotheses or the researcher's preferences.
 - [Workflow](docs/guides/workflow.md): framing a project, starting an assignment, auditing existing mathematics, testing or writing up a result, updating the ledger, committing or pushing a checkpoint, stopping.
 - [Research programmes](docs/guides/research-programme.md): designing an extended investigation, coordinating parallel launches or integrating their returns, and convening a direction meeting.
+- [Related articles](docs/guides/related-articles.md): establishing a second paper in this project, assigning shared results or survey questions to papers, or coordinating concurrent manuscript edits.
 
 - [Research pathways](docs/pathways/README.md): capturing a durable research idea, comparing next directions, preparing a selected pathway, or reconciling affected directions when an assignment ends or a dependency changes.
 - [Mathematical writing](docs/guides/mathematical-writing.md): drafting, revising or reviewing any mathematical exposition, whether a proof, note, report or the article.
@@ -28,3 +29,5 @@ A guide for a part the project does not use, such as the central article, a proo
 Amended 2026-11-10 at the researcher's request: make reusable pathway capture and reconciliation discoverable to future agents without requiring a separate reminder.
 
 Amended 2026-11-25 at the researcher’s request to expose guidance for extended parallel research and committee decisions.
+
+Amended 2026-12-02 at the researcher's request to support related papers in one project.

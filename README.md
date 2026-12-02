@@ -42,6 +42,7 @@ The optional parts sit quietly until the work needs them. Each one's guide is re
 | Part | Used when |
 |---|---|
 | Central article (`manuscript/`) | you develop a paper around a question, known literature or new results. The default layout is amsart; you can bring your own template or a journal's class. |
+| [Related articles](docs/guides/related-articles.md) | two papers have distinct reader questions and draw on some of the same proofs or sources. |
 | Computation | a claim rests on a calculation in Python, SageMath, Macaulay2, GAP, Magma, Mathematica or similar. |
 | Formal verification | a key step is worth checking in Lean, Rocq, Isabelle, Agda or a solver certificate. |
 | Discovery | you search for known results (TheoremSearch, zbMATH, the Stacks Project, the LMFDB, the OEIS and others) or map the project's own results. |

@@ -4,6 +4,8 @@ When the project uses a **central article**, it is the canonical exposition of t
 
 "Central article" names a role. It does not certify readiness for publication or the researcher's acceptance. Maintenance happens inside authorized assignments; this guide creates no recurring task.
 
+If the project adopts [related articles](related-articles.md), use the driver, narrative and admission map named for the paper under review wherever this guide gives the default article's paths. Apply both review tracks to each paper's own text and rendering.
+
 ## One canonical account
 
 Once a result is admitted, the article holds its canonical proof. Earlier standalone notes and audit PDFs remain frozen records with their original review identities, so there are never two live copies of one proof. A later correction updates the article and a dated report. When it changes an earlier claim's validity, put a superseding pointer in status and in the affected report.
